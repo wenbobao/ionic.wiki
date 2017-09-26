@@ -3,14 +3,22 @@
 ```
 npm install -g ionic cordova
 ```
-3. 创建项目：
+3. 终端执行下面命令，创建项目：
 ```
  ionic start MyProject
 ```
-4. 启动项目 
-```
-$ cd MyProject
-$ ionic serve
+注意： 执行上面的命令， 终端会提示让选择一个模版,如下：
+* tabs : a simple 3 tab layout
+* sidemenu: a layout with a swipable menu on the side
+* blank: a bare starter with a single page
+* super: starter project with over 14 ready to use page designs
+* tutorial: a guided starter project
 
+如果不指定模版直接执行 `ionic start MyProject`, 会默认使用 `tabs` 模板。
+
+4. 在浏览器预览项目 
+```
+$ cd MyProject   // 进入到项目目录
+$ ionic serve    // 启动项目
 ```
 
