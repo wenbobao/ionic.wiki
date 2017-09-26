@@ -5,7 +5,16 @@
 ```
 npm install -g ionic cordova
 ```
-
+## iOS 环境
+1. 确保安装了xcode 7.0 以上版本
+2. 终端执行
+```
+ xcode-select --install
+```
+3. 安装ios-deploy工具
+```
+npm install -g ios-deploy
+```
 ## 创建项目
 
 1. 终端执行下面命令，创建项目：
