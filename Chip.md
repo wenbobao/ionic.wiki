@@ -1,1 +1,1 @@
-Chip
+`ion-chip` 是一个可以为label加背景的组件。
