@@ -1,7 +1,6 @@
 ## Getting Started
 
 * [ionic 安装以及创建项目](https://github.com/wenbobao/ionic/wiki/ionic-%E5%AE%89%E8%A3%85%E4%BB%A5%E5%8F%8A%E5%88%9B%E5%BB%BA%E9%A1%B9%E7%9B%AE)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 
 ## API
 
