@@ -56,8 +56,140 @@ An item divider
 </a>
 ```
 
-## Item Placement
+## Item Placement (项目位置)
 
+## 用法
 
+```
+<ion-list>
+
+  <ion-list-header>
+    Header
+  </ion-list-header>
+
+  <ion-item>
+    Item
+  </ion-item>
+
+  <ion-item detail-push>
+    Item with Detail Arrow
+  </ion-item>
+
+  <button ion-item (click)="buttonClick()">
+    Button Item
+  </button>
+
+  <ion-item-divider>
+    Item Divider
+  </ion-item-divider>
+
+  <button ion-item detail-none (click)="buttonClick()">
+    Button Item with no Detail Arrow
+  </button>
+
+  <a ion-item href="https://www.ionicframework.com">
+    Anchor Item
+  </a>
+
+  <ion-item no-lines>
+    Item with no border
+  </ion-item>
+
+  <ion-item text-wrap>
+    Multiline text that should wrap when it is too long
+    to fit on one line in the item.
+  </ion-item>
+
+</ion-list>
+```
+## Advanced
+
+```
+<ion-list>
+
+  <!-- List header with buttons on each side -->
+  <ion-list-header>
+    <button ion-button item-start (click)="buttonClick()">Button</button>
+    List Header
+    <button ion-button outline item-end (click)="buttonClick()">Outline</button>
+  </ion-list-header>
+
+  <!-- Loops through and creates multiple items -->
+  <ion-item *ngFor="let item of items">
+    Item {{item}}
+  </ion-item>
+
+  <!-- Button item with an icon on the left -->
+  <button ion-item>
+    <ion-icon name="star" item-start></ion-icon>
+    Button Item
+  </button>
+
+  <!-- Item with a label and content -->
+  <ion-item>
+    <ion-label>
+      Item Label
+    </ion-label>
+    <div item-content>
+      Item Content next to the label
+    </div>
+  </ion-item>
+
+  <!-- Item with left and right buttons -->
+  <ion-item>
+    <button ion-button item-start (click)="buttonClick()">Button</button>
+    Item
+    <button ion-button outline item-end (click)="buttonClick()">Outline</button>
+  </ion-item>
+
+  <!-- Item divider with a right button -->
+  <ion-item-divider>
+    Item Divider
+    <button ion-button item-end>Button</button>
+  </ion-item-divider>
+
+  <!-- Disabled button item with left and right buttons -->
+  <button ion-item disabled>
+    <button ion-button item-start (click)="buttonClick()">
+      <ion-icon name="home"></ion-icon>
+      Left Icon
+    </button>
+    Disabled Button Item
+    <button ion-button outline item-end (click)="buttonClick()">
+      <ion-icon name="star"></ion-icon>
+      Left Icon
+    </button>
+  </button>
+
+  <!-- Item with an avatar on the left and button on the right -->
+  <ion-item>
+    <ion-avatar item-start>
+      <img src="img/my-avatar.png">
+    </ion-avatar>
+    Avatar Item
+    <button ion-button outline item-end>View</button>
+  </ion-item>
+
+  <!-- Item with a thumbnail on the right -->
+  <ion-item>
+    <h2>Item</h2>
+    <p>Item Paragraph</p>
+    <ion-thumbnail item-end>
+      <img src="img/my-thumbnail.png">
+    </ion-thumbnail>
+  </ion-item>
+
+  <!-- Sliding item -->
+  <ion-item-sliding>
+    <ion-item>
+      Item
+    </ion-item>
+    <ion-item-options>
+      <button ion-button color="primary" (click)="archive()">Archive</button>
+    </ion-item-options>
+  </ion-item-sliding>
+
+</ion-list>
+```
 ## Sass Variables
 [查询地址](https://ionicframework.com/docs/api/components/item/Item/)
