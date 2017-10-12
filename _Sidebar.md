@@ -23,4 +23,5 @@
 * [FabContainer](https://github.com/wenbobao/ionic/wiki/FabContainer)
 * [FabButton](https://github.com/wenbobao/ionic/wiki/FabButton)
 * [FabList](https://github.com/wenbobao/ionic/wiki/FabList)
-
+* [List](https://github.com/wenbobao/ionic/wiki/List)
+* [Item](https://github.com/wenbobao/ionic/wiki/Item)
