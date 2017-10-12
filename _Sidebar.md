@@ -6,6 +6,7 @@
 
 * [Header](https://github.com/wenbobao/ionic/wiki/Header)
 * [Navbar](https://github.com/wenbobao/ionic/wiki/Navbar)
+* [Title](https://github.com/wenbobao/ionic/wiki/Title)
 * [ActionSheetController](https://github.com/wenbobao/ionic/wiki/ActionSheetController)
 * [AlertController](https://github.com/wenbobao/ionic/wiki/AlertController)
 * [App](https://github.com/wenbobao/ionic/wiki/App)
