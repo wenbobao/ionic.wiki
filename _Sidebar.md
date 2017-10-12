@@ -20,4 +20,7 @@
 * [Content](https://github.com/wenbobao/ionic/wiki/Content)
 * [Icon](https://github.com/wenbobao/ionic/wiki/Icon)
 * [Refresher](https://github.com/wenbobao/ionic/wiki/Refresher)
+* [FabContainer](https://github.com/wenbobao/ionic/wiki/FabContainer)
+* [FabButton](https://github.com/wenbobao/ionic/wiki/FabButton)
+* [FabList](https://github.com/wenbobao/ionic/wiki/FabList)
 
