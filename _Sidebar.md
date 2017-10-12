@@ -19,5 +19,5 @@
 * [Config](https://github.com/wenbobao/ionic/wiki/Config)
 * [Content](https://github.com/wenbobao/ionic/wiki/Content)
 * [Icon](https://github.com/wenbobao/ionic/wiki/Icon)
-
+* [Refresher](https://github.com/wenbobao/ionic/wiki/Refresher)
 
