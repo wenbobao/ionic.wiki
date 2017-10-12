@@ -1,22 +1,22 @@
 ## Getting Started
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+* [ionic 安装以及创建项目](https://github.com/wenbobao/ionic/wiki/ionic-%E5%AE%89%E8%A3%85%E4%BB%A5%E5%8F%8A%E5%88%9B%E5%BB%BA%E9%A1%B9%E7%9B%AE)
     * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
 
-## Migration Guide
+## API
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [Header](https://github.com/wenbobao/ionic/wiki/Header)
+* [ActionSheetController](https://github.com/wenbobao/ionic/wiki/ActionSheetController)
+* [AlertController](https://github.com/wenbobao/ionic/wiki/AlertController)
+* [App](https://github.com/wenbobao/ionic/wiki/App)
+* [Avatar](https://github.com/wenbobao/ionic/wiki/Avatar)
+* [Badge](https://github.com/wenbobao/ionic/wiki/Badge)
+* [Button](https://github.com/wenbobao/ionic/wiki/Button)
+* [Checkbox](https://github.com/wenbobao/ionic/wiki/Checkbox)
+* [Chip](https://github.com/wenbobao/ionic/wiki/Chip)
+* [Col](https://github.com/wenbobao/ionic/wiki/Col)
+* [Config](https://github.com/wenbobao/ionic/wiki/Config)
+* [Content](https://github.com/wenbobao/ionic/wiki/Content)
 
-## Communication
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
 
-## Information
-
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
