@@ -18,6 +18,6 @@
 * [Col](https://github.com/wenbobao/ionic/wiki/Col)
 * [Config](https://github.com/wenbobao/ionic/wiki/Config)
 * [Content](https://github.com/wenbobao/ionic/wiki/Content)
-
+* [Icon](https://github.com/wenbobao/ionic/wiki/Icon)
 
 
