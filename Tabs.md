@@ -67,16 +67,6 @@ switchTabs() {
   this.navCtrl.parent.select(2);
 }
 ```
-## 输入属性
-
-| 属性 | 类型 | 详解 |
-| :-- | :-- | :-- |
-| name | string | 选项卡的唯一名称。|
-| selectedIndex | number |第一次加载时默认选中的选项卡索引。如果没有提供选定的索引，那么它将使用第一个选项卡0。 |
-| tabsHighlight | boolean | 如果是true，在选中的选项卡下显示选项卡。|
-| tabsLayout | string | 设置tabbar布局，`icon-top`, `icon-start`, `icon-end`, `icon-bottom`, `icon-hide`, `title-hide` |
-| tabsPlacement | string | 设置tabbar位置，`top`, `bottom` |
-
 ## 实例成员
 
 #### `getByIndex(index)`
@@ -98,7 +88,17 @@ switchTabs() {
 选中那一个`tab`
 #### `viewCtrl`
 
-## 输出属性
+## 属性
+
+| 属性 | 类型 | 详解 |
+| :-- | :-- | :-- |
+| name | string | 选项卡的唯一名称。|
+| selectedIndex | number |第一次加载时默认选中的选项卡索引。如果没有提供选定的索引，那么它将使用第一个选项卡0。 |
+| tabsHighlight | boolean | 如果是true，在选中的选项卡下显示选项卡。|
+| tabsLayout | string | 设置tabbar布局，`icon-top`, `icon-start`, `icon-end`, `icon-bottom`, `icon-hide`, `title-hide` |
+| tabsPlacement | string | 设置tabbar位置，`top`, `bottom` |
+
+## 输出事件
 
 | 属性 |  详解 | 
 | :-- | :-- | 
