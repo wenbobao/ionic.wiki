@@ -76,7 +76,7 @@ export class NewsFeedPage {
 | pullMin | number | 在进入刷新状态之前，用户必须向下拉。默认是60。 |
 | snapbackDuration | number | 重新回到刷新状态需要多少毫秒的时间。默认是280。 |
 
-## 输出属性
+## 输出事件
 
 | 属性 | 类型 | 
 | :-- | :-- | 
