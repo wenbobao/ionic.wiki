@@ -25,3 +25,5 @@
 * [FabList](https://github.com/wenbobao/ionic/wiki/FabList)
 * [List](https://github.com/wenbobao/ionic/wiki/List)
 * [Item](https://github.com/wenbobao/ionic/wiki/Item)
+* [Tabs](https://github.com/wenbobao/ionic/wiki/Tabs)
+* [Tab](https://github.com/wenbobao/ionic/wiki/Tab)
