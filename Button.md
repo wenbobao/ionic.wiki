@@ -1,4 +1,4 @@
-# 实例
+# 用法
 ```
 <!-- Colors -->
 <button ion-button>Default</button>
