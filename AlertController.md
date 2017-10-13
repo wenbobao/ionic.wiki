@@ -1,4 +1,4 @@
-## 实例
+## 用法
 ```
 import { AlertController } from 'ionic-angular';
 
