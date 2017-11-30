@@ -1,1 +1,1 @@
-App
+`App`是`ionic`的实用工具类，用于获取应用程序的各个方面的信息。详细查看 [App](https://ionicframework.com/docs/api/components/app/App/)
