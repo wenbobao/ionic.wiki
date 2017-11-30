@@ -1,6 +1,6 @@
 ## ion-title
 
-`ion-title` 是设置工具栏或导航栏标题的组件。
+`ion-title` 是设置工具栏`ion-toolbar`或导航栏`ion-nav`标题的组件。
 
 ## 用法
 
