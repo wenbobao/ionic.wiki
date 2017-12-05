@@ -11,7 +11,11 @@ npm install -g ionic cordova
 ```
  xcode-select --install
 ```
-3. 安装ios-deploy工具
+3. 安装ios-sim工具
+```
+npm install -g ios-sim
+```
+4. 安装ios-deploy工具
 ```
 npm install -g ios-deploy
 ```
